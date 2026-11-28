@@ -1,0 +1,4 @@
+(executable
+ (public_name AOC2020)
+ (name main)
+ (libraries AOC2020))
